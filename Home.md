@@ -37,7 +37,8 @@ DRAM.py distill -i annotation/annotations.tsv -o genome_summaries --trna_path an
 ```
 
 ## Running DRAM-v
-Annotating and distilling viral contigs requires some preprocessing and an additional input. The contigs must be processed with [VirSorter](https://github.com/simroux/VirSorter) and the processed viral contigs and `VIRSorter_affi-contigs.tab` are used as input to DRAM-v. The following commands will generate the full annotation and distillation of viral contigs: ```bash
+Annotating and distilling viral contigs requires some preprocessing and an additional input. The contigs must be processed with [VirSorter](https://github.com/simroux/VirSorter) and the processed viral contigs and `VIRSorter_affi-contigs.tab` are used as input to DRAM-v. The following commands will generate the full annotation and distillation of viral contigs:
+```bash
 DRAM-v.py annotate -i my_viral_contigs.fa -v VIRSorter_affi-contigs.tab -o annotation
 DRAM-v.py distill -i annotation/annotations.tsv -o annotation/distilled
 ```
