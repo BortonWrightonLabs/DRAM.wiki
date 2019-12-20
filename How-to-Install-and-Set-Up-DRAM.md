@@ -1,3 +1,34 @@
+# Installing DRAM
+To install DRAM some dependencies need to be installed first then DRAM can be installed from this repository. 
+In the future DRAM will be available via both pip and conda.
+
+0. Install Dependencies
+    
+    Dependencies can be installed via conda or by manually installing all dependencies.
+    
+    _Conda Installation_
+    
+    Installed DRAM into a new [conda](https://docs.conda.io/en/latest/) environment using the provided 
+enviornment.yaml file.
+    ```bash
+    wget https://raw.githubusercontent.com/shafferm/DRAM/master/environment.yaml
+    conda env create -f environment.yml -n DRAM
+    ```
+    If this installation method is used then all further steps should be ran inside the created DRAM environment.
+
+    _Manual Installation_
+    
+    If you do not install via a conda enviornment the dependencies [pandas](https://pandas.pydata.org/), 
+    [networkx](https://networkx.github.io/), [scikit-bio](http://scikit-bio.org/),
+    [prodigal](https://github.com/hyattpd/Prodigal), [mmseqs2](https://github.com/soedinglab/mmseqs2), 
+    [hmmer](http://hmmer.org/) and [tRNAscan-SE](http://lowelab.ucsc.edu/tRNAscan-SE/) manually.
+
+1. Download this repository using `git clone https://github.com/shafferm/DRAM.git`
+2. Change directory into the DRAM directory and install DRAM using `pip install -e .`
+
+You have now installed DRAM.
+
+# Setting up DRAM
 To run DRAM you need to set up the databases it needs in order to get annotations from those databases. All 
 databases but KEGG can be downloaded and set up for use with DRAM for you automatically. To get KEGG annotations 
 and fully take advantage of the genome summarization capabilities of DRAM you must have access to the KEGG 
