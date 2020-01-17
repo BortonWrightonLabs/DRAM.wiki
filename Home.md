@@ -19,6 +19,8 @@ It is recommended to install DRAM within a [conda](https://docs.conda.io/en/late
 ```bash
 wget https://raw.githubusercontent.com/shafferm/DRAM/master/environment.yaml
 conda env create -f environment.yml -n DRAM
+git clone https://github.com/shafferm/DRAM.git
+pip install -e .
 ```
 If this installation method is used then all further steps should be ran inside the created DRAM environment.
 
