@@ -1,7 +1,7 @@
 # DRAM in general
 1. I am very interested in metabolism X which is not included in the distillate. Can you add it to the distillate in a future release?
 
-    Maybe! If you are interested in contributing a metabolism or other function to DRAM take the columns form [here](https://github.com/shafferm/DRAM/blob/master/data/genome_summary_form.tsv) and add your functions are rows. Then submit a pull request or add [an issue](https://github.com/shafferm/DRAM/issues) and include your new metabolism in the DRAM format. It will then be reviewed by the DRAM team and if approved will be included in a future release.
+    Maybe! If you are interested in contributing a metabolism or other function to DRAM [you can fill out the form here](https://forms.gle/82rkdf1XL9wx7CdM9). It will then be reviewed by the DRAM team and if approved will be included in a future release. Alternatively, submit a pull request or add [an issue](https://github.com/shafferm/DRAM/issues). To do this take the columns form [here](https://github.com/shafferm/DRAM/blob/master/data/genome_summary_form.tsv) and add your functions as new rows. 
 
 # DRAM for genomes
 1. When I run `DRAM.py annotate` I get an error saying there are too many genomes what does this mean?
