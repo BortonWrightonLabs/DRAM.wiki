@@ -8,6 +8,14 @@
 
     When you want to run DRAM on multiple genomes at once you must use linux wildcard syntax surrounded in quotes. For example if you have a folder full of fasta files of genomes that all end in `.fasta` called `genomes` you need to use the command `DRAM.py annotate -i 'genomes/*.fasta' -o annotations`. If you use `DRAM.py annotate -i genomes/*.fasta -o annotations` your command will not work because then your linux environment is trying to expand the wildcard which will not work with DRAM. Always remember quotes around your input paths with wildcards!
 
+2. What do the gene names that are assigned to each gene mean?
+
+    All genes are named based on the fasta file they come from, the scaffold they come from and the gene number of the scaffold that they are. This format looks like `{fasta name}_{scaffold name}_{gene number}`. For example the gene name `bin.55_scaffold_53_7` would be 7th gene on `scaffold_53` which is from the fasta file called `bin.55`.
+
+3. The scaffolds that are in my `scaffolds.fa` and `annotations.tsv` are not the same as my input what are they now?
+
+    They aren't! Scaffolds cannot have the same name across genomes so DRAM renames them based on the name of the fasta file they are from. FASTA names also should not be repeated across files but DRAM does not check for this. Please make sure that doesn't happen. Scaffolds are renamed to `{fasta name}_{scaffold name}`.
+
 # DRAM-v
 1. Why is there more cells lit up in my DRAM-v liquor than there are genes listed in the number of pAMGs column?
 
