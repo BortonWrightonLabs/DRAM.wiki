@@ -27,7 +27,7 @@ If this installation method is used then all further steps should be run inside 
 ## DRAM setup
 Then set up DRAM using the following command:
 ```bash
-DRAM.py prepare_databases --output_dir DRAM_data --kegg_loc kegg.pep
+DRAM-setup.py prepare_databases --output_dir DRAM_data --kegg_loc kegg.pep
 ```
 
 ## Running DRAM
