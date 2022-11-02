@@ -1,6 +1,6 @@
 Welcome to the wiki for the tool for Distilling and Refining Annotations of Metabolism (DRAM)! Here you will find all you need to know to setup, install and run DRAM and DRAM-v. This page will give you basic instructions to rapidly get DRAM installed and working. If you want more detailed instructions on how DRAM works or what all DRAM options mean then be sure to check out the other pages in the DRAM wiki (see sidebar).
 
-![DRAM Overview](https://raw.githubusercontent.com/shafferm/DRAM/master/images/DRAM_overview.jpeg)
+![DRAM Overview](https://raw.githubusercontent.com/WrightonLabCSU/DRAM/master/images/DRAM_overview.jpeg)
 
 # Overview
 Like the process of making the eponymous glass of whiskey, DRAM distills genome annotations to metabolic functions in three levels that scale in information: (1) Raw, (2) Distillate, and (3) Liquor. Through this distillation process, DRAM is able to annotate high volumes of microbial genomes and organize the resulting information in a way that highlights functional guilds, allowing users to infer organismal metabolism across hundreds of genomes. To obtain the Raw output, DRAM calls genes on input genomes, searches each gene against seven databases, and considers all derived annotations together. This approach significantly increases database searches by at least 25% beyond other annotators such as DFAST, MetaERG, and Prokka. The DRAM Raw output contains all database hits per gene in every input genome, which is the final output for most annotators. DRAM significantly advances genome annotation beyond the final raw output by providing the first of its kind organization and visualization of all annotations into ecosystem relevant functions.
@@ -17,9 +17,9 @@ These are the commands needed to quickly install, setup and get started running 
 ## DRAM installation
 It is recommended to install DRAM within a [conda](https://docs.conda.io/en/latest/) environment. If you would like to install DRAM manually see the How to Install and Set Up DRAM section of the Wiki. 
 ```bash
-wget https://raw.githubusercontent.com/shafferm/DRAM/master/environment.yaml
+wget https://raw.githubusercontent.com/WrightonLabCSU/DRAM/master/environment.yaml
 conda env create -f environment.yaml -n DRAM
-git clone https://github.com/shafferm/DRAM.git
+git clone https://github.com/WrightonLabCSU/DRAM.git
 pip install -e .
 ```
 If this installation method is used then all further steps should be run inside the created DRAM environment.
